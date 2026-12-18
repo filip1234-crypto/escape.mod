@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "gorillaescape",
+  "version": "1.0.0",
+  "name": "Gorilla Escape (No VR, No ResourcePack)",
+  "description": "Duze mapy, losowanie map i potwora, tryby gry, skin malpy bez rak, dekoracje, znajomi i tablice w Minecraft Fabric.",
+  "authors": ["filip1234-crypto"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.gorillaescape.GorillaEscapeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
